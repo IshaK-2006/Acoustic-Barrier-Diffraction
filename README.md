@@ -1,6 +1,6 @@
 # Acoustic Barrier Diffraction: Wave-Based Validation of the Maekawa Project
 
-This repository contains the computational framework, experimental processing scripts, and comparative analysis used to investigate acoustic barrier diffraction in the low-Fresnel-number regime ($N < 21$). The project reconciles classical energy-summation models (e.g., Kurze-Anderson) with wave-based physics in outdoor environments.
+This repository contains the computational framework, experimental processing scripts, and comparative analysis used to investigate acoustic barrier diffraction. The project reconciles classical energy-summation models (e.g., Kurze-Anderson) with wave-based physics in outdoor environments.
 
 ## 📁 Repository Structure
 
